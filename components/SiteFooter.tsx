@@ -28,7 +28,7 @@ export function SiteFooter() {
         </div>
         <div className="mt-12 flex flex-col gap-3 border-t border-hairline pt-6 text-[13px] text-muted">
           <p>
-            {SITE.operator.line}{" "}
+            Building Sauce is built and run by <a href={SITE.operator.url} className="text-muted underline hover:text-accent">{SITE.operator.name}</a>, {SITE.operator.streetAddress}, {SITE.operator.addressLocality} {SITE.operator.postalCode}, United Kingdom.{" "}
             <a href={`mailto:${SITE.email}`} className="text-muted underline hover:text-accent">
               {SITE.email}
             </a>

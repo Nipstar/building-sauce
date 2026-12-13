@@ -181,7 +181,7 @@ export const FEEDS: FeedPage[] = [
       },
       {
         q: "Why a UK company?",
-        a: "Building Sauce is run by Antek Automation, a UK data and automation business. The records are New York's; the pipeline runs every Monday wherever we sit. Questions to hello@buildingsauce.com.",
+        a: "Building Sauce is built and run by Antek Automation, a UK AI automation agency. The records are New York's; the pipeline runs every Monday wherever we sit. Questions to hello@buildingsauce.com.",
       },
       {
         q: "How do I cancel?",

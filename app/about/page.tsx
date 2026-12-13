@@ -8,9 +8,9 @@ import { webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 const META = {
-  title: "About Building Sauce | Run by Antek Automation",
+  title: "About Building Sauce | Built by Antek Automation",
   description:
-    "Building Sauce is a contractor lead feed built from public NYC records, run by Antek Automation, a UK data and automation business.",
+    "Building Sauce is a contractor lead feed built from public NYC records, built and run by Antek Automation, a UK AI automation agency.",
   path: "/about",
 };
 
@@ -25,7 +25,8 @@ export default function AboutPage() {
           <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "About", href: "/about" }]} />
           <h1 className="h1">Who runs Building Sauce</h1>
           <p>
-            Building Sauce is run by Antek Automation, a UK data and automation business. We build data pipelines and
+            Building Sauce is built and run by <a href={SITE.operator.url}>{SITE.operator.name}</a>, an AI automation
+            agency founded by {SITE.operator.founder} and based in Andover, UK. We build data pipelines and
             automation for service businesses. Building Sauce applies that to one question contractors ask every week:
             which buildings have a reason to hire someone, and who decides.
           </p>

@@ -57,9 +57,9 @@ const STATIC: Omit<PageEntry, "live" | "blockers">[] = [
   },
   {
     url: "/about",
-    title: "About Building Sauce | Run by Antek Automation",
+    title: "About Building Sauce | Built by Antek Automation",
     description:
-      "Building Sauce is a contractor lead feed built from public NYC records, run by Antek Automation, a UK data and automation business.",
+      "Building Sauce is a contractor lead feed built from public NYC records, built and run by Antek Automation, a UK AI automation agency.",
     updated: SITE.buildDate,
     phase: 1,
     kind: "page",

@@ -10,6 +10,8 @@ export const SITE = {
     "Building Sauce is a weekly lead feed for contractors. Each row is a New York City building with a dated public record that calls for work, plus the registered owner entity and managing agent. It is run by Antek Automation.",
   operator: {
     name: "Antek Automation",
+    url: "https://www.antekautomation.com",
+    founder: "Andy Norman",
     streetAddress: "Chantry House, 38 Chantry Way",
     addressLocality: "Andover",
     postalCode: "SP10 1LZ",

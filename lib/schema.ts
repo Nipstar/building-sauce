@@ -17,9 +17,11 @@ export function orgSchema(): JsonLdObject {
     description: SITE.entityDescription,
     email: SITE.email,
     ...(SITE.linkedin ? { sameAs: [SITE.linkedin] } : {}),
+    founder: { "@type": "Person", name: SITE.operator.founder },
     parentOrganization: {
       "@type": "Organization",
       name: SITE.operator.name,
+      url: SITE.operator.url,
       address: {
         "@type": "PostalAddress",
         streetAddress: SITE.operator.streetAddress,

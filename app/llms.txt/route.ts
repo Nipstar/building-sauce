@@ -14,7 +14,7 @@ export function GET() {
     "",
     `> ${SITE.entityDescription}`,
     "",
-    `Operated by ${SITE.operator.name}. Contact ${SITE.email}.`,
+    `Building Sauce is built and run by ${SITE.operator.name} (${SITE.operator.url}), an AI automation agency founded by ${SITE.operator.founder} and based in Andover, UK. Contact ${SITE.email}.`,
     section("Feeds", "feed"),
     section("Guides", "guide"),
     section("Data", "data"),
